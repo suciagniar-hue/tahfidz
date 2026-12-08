@@ -1,0 +1,6 @@
+# Tutup daftar isi folder, folder .git, dan file yang tidak boleh diunduh publik
+Options -Indexes
+RedirectMatch 404 /\.git
+<FilesMatch "(\.(sql|md|gz|log)|koneksi\.local\.php)$">
+  Require all denied
+</FilesMatch>
